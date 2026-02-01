@@ -1,0 +1,21 @@
+{
+	"name": "feedback-insight-engine",
+	"version": "0.1.0",
+	"private": true,
+	"scripts": {
+		"deploy": "wrangler deploy",
+		"dev": "wrangler dev",
+		"start": "wrangler dev",
+		"test": "vitest",
+		"cf-typegen": "wrangler types",
+		"db:init": "wrangler d1 execute feedback-db --local --file=./schema.sql",
+		"db:seed": "wrangler d1 execute feedback-db --local --file=./seed.sql"
+	},
+	"devDependencies": {
+		"@cloudflare/vitest-pool-workers": "^0.12.4",
+		"@cloudflare/workers-types": "^4.20240129.0",
+		"typescript": "^5.5.2",
+		"vitest": "~3.2.0",
+		"wrangler": "^4.61.1"
+	}
+}

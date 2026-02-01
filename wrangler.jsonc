@@ -1,0 +1,23 @@
+{
+	"$schema": "node_modules/wrangler/config-schema.json",
+	"name": "feedback-insight-engine",
+	"main": "src/index.ts",
+	"compatibility_date": "2026-01-28",
+	"observability": {
+		"enabled": true
+	},
+
+	// D1 Database for storing feedback items
+	"d1_databases": [
+		{
+			"binding": "DB",
+			"database_name": "feedback-db",
+			"database_id": "3b30a5f3-fdfb-4238-8b62-ca09317ecd6c"
+		}
+	],
+
+	// Workers AI for theme classification
+	"ai": {
+		"binding": "AI"
+	}
+}
